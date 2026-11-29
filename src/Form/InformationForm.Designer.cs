@@ -59,7 +59,7 @@
             this.ToolsBar_Close_InfForm.FlatAppearance.MouseDownBackColor =  System.Drawing.SystemColors.ControlDarkDark;
             this.ToolsBar_Close_InfForm.FlatAppearance.MouseOverBackColor =  System.Drawing.Color.Transparent;
             this.ToolsBar_Close_InfForm.FlatStyle                         =  System.Windows.Forms.FlatStyle.Flat;
-            this.ToolsBar_Close_InfForm.Location                          =  new System.Drawing.Point(344, 2);
+            this.ToolsBar_Close_InfForm.Location                          =  new System.Drawing.Point(344, 1);
             this.ToolsBar_Close_InfForm.Name                              =  "ToolsBar_Close_InfForm";
             this.ToolsBar_Close_InfForm.Size                              =  new System.Drawing.Size(49, 27);
             this.ToolsBar_Close_InfForm.TabIndex                          =  3;
@@ -77,7 +77,7 @@
             this.ToolsBar_Close.FlatAppearance.MouseDownBackColor         =  System.Drawing.SystemColors.ControlDarkDark;
             this.ToolsBar_Close.FlatAppearance.MouseOverBackColor         =  System.Drawing.Color.Transparent;
             this.ToolsBar_Close.FlatStyle                                 =  System.Windows.Forms.FlatStyle.Flat;
-            this.ToolsBar_Close.Location                                  =  new System.Drawing.Point(344, 2);
+            this.ToolsBar_Close.Location                                  =  new System.Drawing.Point(344, 1);
             this.ToolsBar_Close.Name                                      =  "ToolsBar_Close";
             this.ToolsBar_Close.Size                                      =  new System.Drawing.Size(49, 27);
             this.ToolsBar_Close.TabIndex                                  =  0;
@@ -86,10 +86,10 @@
             // LB_Version
             // 
             this.LB_Version.BackColor                                     =  System.Drawing.Color.Transparent;
-            this.LB_Version.Font                                          =  new System.Drawing.Font("Unispace", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.LB_Version.Font                                          =  new System.Drawing.Font("Segoe Script", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.LB_Version.Location                                      =  new System.Drawing.Point(9, 381);
             this.LB_Version.Name                                          =  "LB_Version";
-            this.LB_Version.Size                                          =  new System.Drawing.Size(106, 21);
+            this.LB_Version.Size                                          =  new System.Drawing.Size(106, 22);
             this.LB_Version.TabIndex                                      =  3;
             this.LB_Version.Text                                          =  "WizClicker x";
             // 
@@ -97,6 +97,7 @@
             // 
             this.AutoScaleDimensions                                      =  new System.Drawing.SizeF(6F, 13F);
             this.AutoScaleMode                                            =  System.Windows.Forms.AutoScaleMode.Font;
+            this.BackColor                                                =  System.Drawing.SystemColors.Control;
             this.BackgroundImage                                          =  global::WizClicker.Properties.Resources.Infos;
             this.ClientSize                                               =  new System.Drawing.Size(400, 400);
             this.Controls.Add(this.LB_Version);
@@ -104,8 +105,8 @@
             this.Cursor          =  System.Windows.Forms.Cursors.Help;
             this.FormBorderStyle =  System.Windows.Forms.FormBorderStyle.None;
             this.Icon            =  ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
+            this.Location        =  new System.Drawing.Point(15, 15);
             this.Name            =  "InformationForm";
-            this.Text            =  "InformationsForm";
             this.Load            += new System.EventHandler(this.OnFormLoaded);
             this.Custom_ToolsBar.ResumeLayout(false);
             this.Custom_ToolsBar.PerformLayout();
@@ -115,7 +116,7 @@
         private System.Windows.Forms.Label LB_Version;
 #endregion
 
-        private System.Windows.Forms.Panel Custom_ToolsBar;
+        private System.Windows.Forms.Panel  Custom_ToolsBar;
         private System.Windows.Forms.Button ToolsBar_Close_InfForm;
         private System.Windows.Forms.Button ToolsBar_Close;
     }
